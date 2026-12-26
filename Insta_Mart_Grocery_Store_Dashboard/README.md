@@ -1,5 +1,6 @@
 ## 📸 Dashboard Preview
-<img src="[https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/e928a46baebb57216b3b905ab84f77a5e019a2b3/Ecommerce_Dashboard/Ecommerce_Dashboard.png](https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/a3d3cbd3e1754666326811c7628c2966077c7ee8/Insta_Mart_Grocery_Store_Dashboard/Screenshot%202026-12-26%20160237.png)" alt="Image Description" width="1000">
+<img src="https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/a467ed6c01f9135b542abe1cd440da358e0c0058/Insta_Mart_Grocery_Store_Dashboard/Screenshot%202026-12-26%20160237.png" alt="Image Description" width="1000">
+
 
 ---
 
