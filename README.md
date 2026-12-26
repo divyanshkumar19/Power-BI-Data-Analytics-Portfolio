@@ -10,5 +10,8 @@ A professional portfolio of Power BI projects focused on data analysis, visualiz
 # Retail_Sales_Dashboard
 <img src="https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/f0e3dea7c55bae1c4555a22307b5789aa94facf7/Retail%20Sales%20%26%20Profit%20Analysis/Retail_sales_dashboard.jpeg" alt="Image Description" width="600">
 
-# Supply-chain-inventory-analytics
+# Supply_chain_inventory_analytics
 <img src="https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/73db11f05eac86d201aba90e809f2d2947aaabe4/supply-chain-inventory-analytics/Supply_Chain_Dashboard.png" alt="Image Description" width="600">
+
+# Swiggy_Instamart_Sales_Analytics_Dashboard
+<img src="https://github.com/divyanshkumar19/Power-BI-Data-Analytics-Portfolio/blob/a467ed6c01f9135b542abe1cd440da358e0c0058/Insta_Mart_Grocery_Store_Dashboard/Screenshot%202026-12-26%20160237.png" alt="Image Description" width="600">
